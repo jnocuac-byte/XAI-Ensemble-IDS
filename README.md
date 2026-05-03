@@ -248,7 +248,7 @@ Referencia clásica:
 | Autor | Rol |
 |-------|-----|
 | **Juan Nocua** ([@jnocuac-byte](https://github.com/jnocuac-byte)) | Entorno, descarga de datos, entrenamiento, SHAP, LIME |
-| **David Heredia** | Preparación de datos, Atención (MLP), dashboard, documentación |
+| **David Heredia** ([@juanHerediaPro](https://github.com/juanHerediaPro)) | Preparación de datos, Atención (MLP), dashboard, documentación |
 
 **Asignatura:** Laboratorio Taller – Proyecto Final  
 **Semestre:** 7mo  
